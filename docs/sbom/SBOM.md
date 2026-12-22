@@ -1,6 +1,6 @@
 # Software Bill of Materials - cveclient
 
-**Version:** 1.0.25 | **License:** MIT | **Generated:** 2026-11-18
+**Version:** 1.0.25 | **License:** MIT | **Generated:** 2026-12-22
 
 ## Runtime Components
 
@@ -55,7 +55,7 @@
 | jsdom | 26.1.0 | MIT |
 | vitest | 4.1.12 | MIT |
 
-<details><summary>Transitive npm dependencies (106)</summary>
+<details><summary>Transitive npm dependencies (108)</summary>
 
 | Package | Version | License |
 |---------|---------|---------|
@@ -66,23 +66,24 @@
 | @csstools/css-parser-algorithms | 3.0.5 | MIT |
 | @csstools/css-tokenizer | 3.0.4 | MIT |
 | @jridgewell/sourcemap-codec | 1.6.0 | MIT |
-| @oxc-project/types | 0.155.0 | MIT |
-| @rolldown/binding-android-arm-eabi | 1.2.15 | MIT |
-| @rolldown/binding-android-arm64 | 1.2.15 | MIT |
-| @rolldown/binding-darwin-arm64 | 1.2.15 | MIT |
-| @rolldown/binding-darwin-x64 | 1.2.15 | MIT |
-| @rolldown/binding-freebsd-x64 | 1.2.15 | MIT |
-| @rolldown/binding-linux-arm-gnueabihf | 1.2.15 | MIT |
-| @rolldown/binding-linux-arm64-gnu | 1.2.15 | MIT |
-| @rolldown/binding-linux-arm64-musl | 1.2.15 | MIT |
-| @rolldown/binding-linux-ppc64-gnu | 1.2.15 | MIT |
-| @rolldown/binding-linux-s390x-gnu | 1.2.15 | MIT |
-| @rolldown/binding-linux-x64-gnu | 1.2.15 | MIT |
-| @rolldown/binding-linux-x64-musl | 1.2.15 | MIT |
-| @rolldown/binding-openharmony-arm64 | 1.2.15 | MIT |
-| @rolldown/binding-win32-arm64-msvc | 1.2.15 | MIT |
-| @rolldown/binding-win32-x64-msvc | 1.2.15 | MIT |
-| @rolldown/pluginutils | 1.0.1 | MIT |
+| @oxc-project/types | 0.163.0 | MIT |
+| @rolldown/binding-android-arm-eabi | 1.5.1 | MIT |
+| @rolldown/binding-android-arm64 | 1.5.1 | MIT |
+| @rolldown/binding-darwin-arm64 | 1.5.1 | MIT |
+| @rolldown/binding-darwin-x64 | 1.5.1 | MIT |
+| @rolldown/binding-freebsd-x64 | 1.5.1 | MIT |
+| @rolldown/binding-linux-arm-gnueabihf | 1.5.1 | MIT |
+| @rolldown/binding-linux-arm64-gnu | 1.5.1 | MIT |
+| @rolldown/binding-linux-arm64-musl | 1.5.1 | MIT |
+| @rolldown/binding-linux-ppc64-gnu | 1.5.1 | MIT |
+| @rolldown/binding-linux-s390x-gnu | 1.5.1 | MIT |
+| @rolldown/binding-linux-x64-gnu | 1.5.1 | MIT |
+| @rolldown/binding-linux-x64-musl | 1.5.1 | MIT |
+| @rolldown/binding-openharmony-arm64 | 1.5.1 | MIT |
+| @rolldown/binding-wasm32-wasi | 1.5.1 | MIT |
+| @rolldown/binding-win32-arm64-msvc | 1.5.1 | MIT |
+| @rolldown/binding-win32-x64-msvc | 1.5.1 | MIT |
+| @rolldown/pluginutils | 1.1.2 | MIT |
 | @standard-schema/spec | 1.1.0 | MIT |
 | @types/chai | 5.2.3 | MIT |
 | @types/deep-eql | 4.0.2 | MIT |
@@ -130,20 +131,21 @@
 | magic-string | 0.30.21 | MIT |
 | ms | 2.1.3 | MIT |
 | nanoid | 3.3.20 | MIT |
+| napi-windows-process-start-time | 0.1.0 | MIT |
 | nwsapi | 2.2.23 | MIT |
 | obug | 2.1.1 | MIT |
 | parse5 | 7.3.0 | MIT |
 | pathe | 2.0.3 | MIT |
 | picocolors | 1.1.1 | ISC |
 | picomatch | 4.0.7 | MIT |
-| postcss | 8.5.31 | MIT |
+| postcss | 8.5.35 | MIT |
 | punycode | 2.3.1 | MIT |
-| rolldown | 1.2.15 | MIT |
+| rolldown | 1.5.1 | MIT |
 | rrweb-cssom | 0.8.0 | MIT |
 | safer-buffer | 2.1.2 | MIT |
 | saxes | 6.0.0 | ISC |
 | siginfo | 2.0.0 | ISC |
-| source-map-js | 1.2.2 | BSD-3-Clause |
+| source-map-js | 1.3.0 | BSD-3-Clause |
 | stackback | 0.0.2 | MIT |
 | std-env | 4.1.0 | MIT |
 | symbol-tree | 3.2.4 | MIT |
@@ -155,7 +157,7 @@
 | tldts-core | 6.1.86 | MIT |
 | tough-cookie | 5.1.2 | BSD-3-Clause |
 | tr46 | 5.1.1 | MIT |
-| vite | 8.3.5 | MIT |
+| vite | 8.4.4 | MIT |
 | w3c-xmlserializer | 5.0.0 | MIT |
 | webidl-conversions | 7.0.0 | BSD-2-Clause |
 | whatwg-encoding | 3.1.1 | MIT |

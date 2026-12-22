@@ -2,10 +2,10 @@
   "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:e70bfc3c-c9ac-413c-a997-78a39dbb076e",
+  "serialNumber": "urn:uuid:7bf4492a-79ac-4735-bb10-0cdc90b721a8",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-18T07:43:08.373Z",
+    "timestamp": "2026-12-22T16:13:07.799Z",
     "tools": [
       {
         "name": "cveClient-sbom-generator",
