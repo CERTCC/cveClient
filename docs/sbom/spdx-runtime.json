@@ -3,9 +3,9 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "cveclient-runtime-sbom",
-  "documentNamespace": "https://github.com/CERTCC/cveClient/spdx/runtime/27ac377d-46bd-4599-ba26-3a81344ccf13",
+  "documentNamespace": "https://github.com/CERTCC/cveClient/spdx/runtime/7ea34bc9-0c88-49c0-991f-fc454f3e4854",
   "creationInfo": {
-    "created": "2026-11-18T07:43:08.373Z",
+    "created": "2026-12-22T16:13:07.800Z",
     "creators": [
       "Tool: cveClient-sbom-generator-1.0.25",
       "Organization: CERT/CC"
